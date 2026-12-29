@@ -1,0 +1,40 @@
+TITLE: THE HEALER'S COMPASS
+
+LOGLINE:
+Amidst the violent collapse of the late Han Dynasty and a catastrophic plague that wipes out two-thirds of his clan, a scholarly magistrate-turned-physician defies imperial orthodoxy and encroaching warlords to decode the mysteries of epidemic disease, authoring the foundational clinical text of East Asian medicine and restoring hope to a freezing, dying nation.
+
+PLOT OUTLINE:
+
+ACT I: THE FROST OF LOSS
+- Introduction & Historical Backdrop (c. 190 AD): The Eastern Han Dynasty is crumbling under palace intrigue and warlord rebellions. In Nanyang Commandery, Zhang Ji (courtesy name Zhongjing) is an esteemed local scholar and junior official known for his scrupulous integrity and keen interest in pharmacology.
+- The Coming Pestilence: A devastating, unexplained febrile epidemic ("Cold Damage") sweeps the Yellow and Yangtze River valleys. Superstition reigns: shamans chant, quacks sell poisoned talismans, and imperial edicts prescribe blind fatalism.
+- Inciting Incident (The Decimation of the Clan): Within ten agonizing months, the epidemic breaches the Zhang ancestral home. Despite Zhongjing's desperate attempts with standard apothecary recipes, over two hundred members of his clan—two-thirds of his family, including his beloved nephew Cheng and venerable elders—die in feverish delirium.
+- The Turning Point: Weeping over his family's graves, Zhongjing burns his civil service essays on court etiquette. He realizes that ranks and titles are hollow vanities in the face of suffering. Swearing an oath to discover the fundamental laws governing pestilence, he accepts the distant post of Governor of Changsha—not for ambition, but to secure provincial archives and state resources to conduct empirical clinical research.
+
+ACT II: THE HALL OF MERCY AND THE LONG WINTER
+- Act II-A: Transforming the Yamen (Changsha, c. 196–205 AD)
+  - Shattering Tradition: Defying centuries of feudal etiquette forbidding high officials from touching commoners, Governor Zhang throws open the central hall of the government yamen on the first and fifteenth of every month, converting it into a free public clinic ("Sitting in the Hall to Heal").
+  - The Scientific Method of Antiquity: Together with Lady Mei, Zhongjing meticulously documents pulse patterns, tongue appearances, and the progression of symptoms across thousands of patients. He begins formulating his revolutionary "Six-Stage" diagnostic framework (Taiyang to Jueyin), mapping how cold and pathogen invade from the exterior to the deep organs.
+  - Bureaucratic Backlash: Court-appointed elites led by Preceptor Shen accuse Zhang of desecrating imperial dignity and undermining public morale during wartime. Shen insists fevers are divine retribution to be quarantined by force and fire.
+
+- Midpoint: The Siege of Sickness
+  - A brutal winter outbreak collides with refugees fleeing warlord armies along the Yangtze. General Han Kang is dispatched with orders to burn the refugee encampments outside Changsha to halt the contagion.
+  - Zhang puts his body between the soldiers' torches and the sick. He negotiates three days to prove his empirical treatments can break the febrile crisis. Working day and night, using sweating therapies (such as Cinnamon Twig and Ephedra decoctions) on early-stage patients and purgative methods on internal heat cases, Zhang turns the tide: the death rate plummets from ninety percent to under ten percent. General Han kneels in reverence, standing down his troops.
+  - However, warlord factionalism violently fractures the region. As warlord Cao Cao and southern rivals maneuver for supremacy, Zhang is stripped of his governorship for refusing to divert medical grain reserves to war efforts.
+
+- Act II-B: The Pilgrimage of Exile & The Winter Solstice (c. 208 AD)
+  - Driven out of Changsha, Zhang and Lady Mei journey north toward his ruined hometown of Nanyang amidst blizzards and displaced multitudes.
+  - Low Point / The Frozen River: Reaching the banks of the icy Baihe River, Zhang finds thousands of starving, penniless refugees shivering in the snow. Their ears are swollen, purpuric, and rotting from frostbite; despair and hypothermia are claiming more lives than arrows. With his clinical notes half-waterlogged and his own health fraying, Zhang breaks down, questioning whether one physician's brush can ever stem the ocean of human misery.
+  - The Spark of Compassion (The Legend of Jiaozi): Refusing to surrender, Zhang rallies his apprentices and village women. Requisitioning cauldrons, he combines mutton, hot chili, and blood-invigorating herbs, wrapping the filling in ear-shaped pockets of dough ("Jiao'er"). He boils them in rich, warming broth and serves them across the Winter Solstice ("Quhan Jiao'er Tang" - Cold-Expelling Ear Soup).
+  - The warm soup and medicine stimulate circulation, curing the frostbitten ears, warming the frozen bellies, and reawakening the will to live among the refugees. A local act of kitchen medicine transforms into a cultural rebirth.
+
+ACT III: THE ETERNAL TREATISE
+- Gathering the Light (Nanyang, c. 210–219 AD):
+  - Retiring to a modest thatch compound, Zhang is sought out by surviving physicians, disciples, and commoners from across the realm.
+  - A Deadlier Mutation: A final, vicious wave of internal-organ pestilence strikes the central plains, defying basic remedies. Even Preceptor Shen falls victim to the fever, abandoned by his aristocratic patrons. In an act of profound grace, Zhang treats his former persecutor with targeted, balanced formulas (White Tiger Decoction and Minor Chaihu Decoction), reviving Shen and transforming his fiercest critic into an awe-struck disciple.
+- The Climax (Transcribing Against the Ashes of War):
+  - Sensing approaching death and the fires of the burgeoning Three Kingdoms wars, Zhang works feverishly to compile his life's masterwork: Shanghan Zabing Lun (Treatise on Cold Damage and Miscellaneous Diseases), alongside its companion Jingui Yaolüe (Prescriptions from the Golden Cabinet).
+  - As rival skirmishes light the nearby horizon in flame, Zhang and dozens of students work by oil lamps through the night, carving formulas onto thousands of bamboo slips and copying them onto silk scrolls. Copies are sealed into protective bamboo cylinders and entrusted to traveling merchants and students headed across China to ensure humanity's hard-won medical shield survives the dark age.
+- Resolution & Historical Coda:
+  - An elderly Zhang Zhongjing sits on his porch in the quiet snow, watching village children laugh as they fold ear-shaped dumplings for the Winter Solstice. He holds Lady Mei’s hand, peaceful in the knowledge that while bodies perish, the light of empirical medicine and human empathy cannot be extinguished.
+  - On-screen epilogue cards explain that his Treatise on Cold Damage became one of the four cardinal pillars of Traditional Chinese and East Asian medicine, establishing clinical differential diagnosis centuries ahead of global contemporaries. Revered as the "Sage of Medicine" (Yisheng), his formulas are still prescribed to millions today, and dumplings remain a perennial symbol of protection and warmth across the globe.
